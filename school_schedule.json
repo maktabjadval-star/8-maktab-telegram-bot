@@ -1,0 +1,8171 @@
+{
+  "days": [
+    "Dushanba",
+    "Seshanba",
+    "Chorshanba",
+    "Payshanba",
+    "Juma",
+    "Shanba"
+  ],
+  "lessons": [
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8A",
+      "subject": "Kel. s",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8D",
+      "subject": "Kel. s",
+      "teachers": [
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9A",
+      "subject": "Kel. s",
+      "teachers": [
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Ismanova D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9D",
+      "subject": "Kel. s",
+      "teachers": [
+        "G`aniyev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10A",
+      "subject": "Kel. s",
+      "teachers": [
+        "Yusupova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10D",
+      "subject": "Kel. s",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11A",
+      "subject": "Kel. s",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11D",
+      "subject": "Kel. s",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8A",
+      "subject": "Geome",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9A",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9B",
+      "subject": "Algeb",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10A",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10B",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11B",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11D",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8A",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8B",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8D",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9A",
+      "subject": "Algeb",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Boymirzayeva F"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9D",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "G`oziboyev I"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11B",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8A",
+      "subject": "Algeb",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8B",
+      "subject": "Iqtis / Geogr",
+      "teachers": [
+        "Nishanov S",
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9B",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Boymirzayeva F"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10B",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11A",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11B",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8A",
+      "subject": "Chizm",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8B",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8D",
+      "subject": "Iqtis / Geogr",
+      "teachers": [
+        "Nishanov S",
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9A",
+      "subject": "Geogr / Iqtis",
+      "teachers": [
+        "Rizzayeva A",
+        "Nishanov S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9D",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10B",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Nosirova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8A",
+      "subject": "Iqtis / Geogr",
+      "teachers": [
+        "Nishanov S",
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8B",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Boymirzayeva F"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "11D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5A",
+      "subject": "Kel. s",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5D",
+      "subject": "Kel. s",
+      "teachers": [
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6A",
+      "subject": "Kel. s",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Ziyoviddinova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7A",
+      "subject": "Kel. s",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7B",
+      "subject": "Kel. s",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7D",
+      "subject": "Kel. s",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5B",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5D",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7A",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7B",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5A",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5B",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6B",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7A",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7D",
+      "subject": "Algeb",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5B",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5D",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6A",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6B",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7A",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7B",
+      "subject": "Algeb",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7D",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5D",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6A",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6B",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7D",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "5A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "6A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "Nosirova S"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "6B",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7A",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Dushanba",
+      "day_code": "Du",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7D",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8D",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9A",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9B",
+      "subject": "Algeb",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10A",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10B",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10D",
+      "subject": "Geogr",
+      "teachers": [
+        "Qozaqov M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Yusupov O",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11B",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11D",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8B",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9B",
+      "subject": "Geome",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9D",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10A",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10B",
+      "subject": "Geogr",
+      "teachers": [
+        "Qozaqov M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10D",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11A",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Yusupov O",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11D",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8A",
+      "subject": "Algeb",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8D",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9A",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9B",
+      "subject": "Jax. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9D",
+      "subject": "Texno",
+      "teachers": [
+        "Mamadjonova N",
+        "Jo`raboyev T"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10A",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10B",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10D",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11D",
+      "subject": "Jis. t",
+      "teachers": [
+        "Yusupov O",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8B",
+      "subject": "Chizm",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8D",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9A",
+      "subject": "Algeb",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9B",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10A",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10B",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10D",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11A",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11B",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8A",
+      "subject": "Texno",
+      "teachers": [
+        "Mamadjonova N",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8B",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8D",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9A",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9B",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9D",
+      "subject": "Jax. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10A",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11A",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8A",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9A",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9D",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10B",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "11B",
+      "subject": "Tad. a",
+      "teachers": [
+        "Nishanov S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5D",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6A",
+      "subject": "Musiq",
+      "teachers": [
+        "Olimjanova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7A",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7D",
+      "subject": "Geome",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5B",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5D",
+      "subject": "Musiq",
+      "teachers": [
+        "Boymirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6B",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7B",
+      "subject": "Geome",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7D",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5B",
+      "subject": "Musiq",
+      "teachers": [
+        "Boymirzayeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5D",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6B",
+      "subject": "Musiq",
+      "teachers": [
+        "Olimjanova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7D",
+      "subject": "Algeb",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5B",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6B",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7A",
+      "subject": "Geome",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7B",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5D",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Rasulov J"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7A",
+      "subject": "Algeb",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7B",
+      "subject": "Algeb",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "5D",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Seshanba",
+      "day_code": "Se",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8B",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9A",
+      "subject": "Geome",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9D",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11A",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11D",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9B",
+      "subject": "Algeb",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10A",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10D",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11A",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11B",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11D",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8A",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8D",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9D",
+      "subject": "Chizm",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10A",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10B",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10D",
+      "subject": "Tarbi",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11A",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Yusupov O",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8B",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8D",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9B",
+      "subject": "Texno",
+      "teachers": [
+        "Mamadjonova N",
+        "Jo`raboyev T"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11D",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8A",
+      "subject": "Rus. t",
+      "teachers": [
+        "G`oziboyev I",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8D",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10A",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10D",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Nosirova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11D",
+      "subject": "Tad. a",
+      "teachers": [
+        "Nishanov S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8D",
+      "subject": "Adabi",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9A",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9B",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9D",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5A",
+      "subject": "Musiq",
+      "teachers": [
+        "Boymirzayeva D"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5B",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "Nosirova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7A",
+      "subject": "Algeb",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7D",
+      "subject": "Adabi",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5A",
+      "subject": "Tarix",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5D",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Rasulov J"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "G`oziboyev I"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7A",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7B",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7D",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5D",
+      "subject": "Adabi",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7B",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6B",
+      "subject": "Tarix",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7B",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7D",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5B",
+      "subject": "Tarix",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5D",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6B",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ziyoviddinova M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "5B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7A",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Chorshanba",
+      "day_code": "Ch",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ziyoviddinova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8D",
+      "subject": "Adabi",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9A",
+      "subject": "Biolo",
+      "teachers": [
+        "Tojiboyeva I"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9B",
+      "subject": "Chizm",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9D",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10B",
+      "subject": "Geogr",
+      "teachers": [
+        "Qozaqov M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10D",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11A",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8D",
+      "subject": "Chizm",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9B",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10A",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10B",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10D",
+      "subject": "Geogr",
+      "teachers": [
+        "Qozaqov M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11A",
+      "subject": "Tad. a",
+      "teachers": [
+        "Nishanov S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11B",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11D",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8A",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8D",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9A",
+      "subject": "Chizm",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9B",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9D",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10A",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10D",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11B",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11D",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8B",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9A",
+      "subject": "Biolo",
+      "teachers": [
+        "Tojiboyeva I"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10A",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10D",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Yusupov O",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11B",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11D",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8A",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9A",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10B",
+      "subject": "ChYOT",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "G`oziboyev I"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11A",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11D",
+      "subject": "Jis. t",
+      "teachers": [
+        "Yusupov O",
+        "Juraboyeva F"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8A",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8B",
+      "subject": "Texno",
+      "teachers": [
+        "Mamadjonova N",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8D",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9B",
+      "subject": "Geogr /",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "11A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6A",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6B",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7A",
+      "subject": "Jax. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7B",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7D",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5A",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6A",
+      "subject": "Tarix",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6B",
+      "subject": "Texno",
+      "teachers": [
+        "Jo`raboyev T",
+        "Tojiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7D",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5A",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5B",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5D",
+      "subject": "Adabi",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Rasulov J"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ziyoviddinova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7D",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5B",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5D",
+      "subject": "Tarix",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6B",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7B",
+      "subject": "Geogr",
+      "teachers": [
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5B",
+      "subject": "Tarix",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5D",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6A",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7D",
+      "subject": "Jax. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7B",
+      "subject": "Tas. s",
+      "teachers": [
+        "Mamadjonova N"
+      ]
+    },
+    {
+      "day": "Payshanba",
+      "day_code": "Pa",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7D",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8B",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8D",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Boymirzayeva F"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10B",
+      "subject": "Jax. t",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8A",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8B",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Boymirzayeva F"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9D",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10B",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10D",
+      "subject": "Jax. t",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11A",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11B",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11D",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8A",
+      "subject": "Geome",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8B",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Boymirzayeva F"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9B",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10B",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11B",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11D",
+      "subject": "Tarbi",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8A",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8B",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8D",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9A",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9D",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10A",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10B",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11B",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11D",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8A",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8D",
+      "subject": "Jax. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9D",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10A",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10D",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11B",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11D",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8D",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9A",
+      "subject": "Jax. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9B",
+      "subject": "Jis. t",
+      "teachers": [
+        "G`aniyev B",
+        "Yusupov O"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9D",
+      "subject": "Fizik",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10A",
+      "subject": "Dav. x",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10D",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "11A",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "11B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "11D",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6B",
+      "subject": "Tarix",
+      "teachers": [
+        "Abdullayeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7B",
+      "subject": "Musiq",
+      "teachers": [
+        "Olimjanova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7D",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5A",
+      "subject": "Adabi",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5B",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5D",
+      "subject": "Tarix",
+      "teachers": [
+        "Mirzayeva D"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6A",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6B",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7D",
+      "subject": "Musiq",
+      "teachers": [
+        "Olimjanova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5B",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7A",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5A",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5B",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5D",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6A",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6B",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Valiyeva D"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7B",
+      "subject": "Jax. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7D",
+      "subject": "Algeb",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5A",
+      "subject": "Tarbi",
+      "teachers": [
+        "Tojiboyeva G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5B",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7A",
+      "subject": "Musiq",
+      "teachers": [
+        "Olimjanova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7B",
+      "subject": "Algeb",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Juma",
+      "day_code": "Ju",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7D",
+      "subject": "Jis. t",
+      "teachers": [
+        "Raximov T"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8A",
+      "subject": "Algeb",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8B",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "8D",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9A",
+      "subject": "Geome",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "9D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "10D",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11B",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 1,
+      "start": "8:00",
+      "end": "08:45",
+      "class": "11D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8A",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "8D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9A",
+      "subject": "Algeb",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "9D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10B",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "10D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11A",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Nosirova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 2,
+      "start": "8:50",
+      "end": "09:35",
+      "class": "11D",
+      "subject": "Astro",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8A",
+      "subject": "O`z. t",
+      "teachers": [
+        "Muradova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "8D",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9B",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "9D",
+      "subject": "O`z. t",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10B",
+      "subject": "Algeb",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "10D",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11A",
+      "subject": "Astro",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Ismanova D",
+        "Mo`minova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 3,
+      "start": "9:40",
+      "end": "10:25",
+      "class": "11D",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8A",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "8D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "9D",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10A",
+      "subject": "Algeb",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "10D",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Nosirova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11B",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 4,
+      "start": "10:30",
+      "end": "11:15",
+      "class": "11D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8A",
+      "subject": "Rus. t",
+      "teachers": [
+        "G`oziboyev I",
+        "Ikramova O"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8B",
+      "subject": "Geome",
+      "teachers": [
+        "Murodullayeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "8D",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9A",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdumalikova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9B",
+      "subject": "Geome",
+      "teachers": [
+        "Abduraxmonov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "9D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10A",
+      "subject": "Kimyo",
+      "teachers": [
+        "Xasanova N"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "10D",
+      "subject": "Geome",
+      "teachers": [
+        "Adashev J"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11A",
+      "subject": "Biolo",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11B",
+      "subject": "Astro",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 5,
+      "start": "11:20",
+      "end": "12:05",
+      "class": "11D",
+      "subject": "Adabi",
+      "teachers": [
+        "Sultanova Z"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "8B",
+      "subject": "Fizik",
+      "teachers": [
+        "To`ychiboyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Abdurasulov I",
+        "Parpiyev M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9B",
+      "subject": "/ Iqtis",
+      "teachers": [
+        "Nishanov S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "9D",
+      "subject": "Iqtis / Geogr",
+      "teachers": [
+        "Nishanov S",
+        "Rizzayeva A"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 6,
+      "start": "12:25",
+      "end": "13:10",
+      "class": "10D",
+      "subject": "Infor",
+      "teachers": [
+        "Yusupova N",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5A",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5B",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "5D",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Rasulov J"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "6B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7A",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ziyoviddinova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 7,
+      "start": "13:15",
+      "end": "13:55",
+      "class": "7D",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5A",
+      "subject": "Tarix",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5B",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "5D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "O`rmanova D"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "6B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7B",
+      "subject": "Biolo",
+      "teachers": [
+        "Xodjiyeva M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 8,
+      "start": "14:00",
+      "end": "14:40",
+      "class": "7D",
+      "subject": "Adabi",
+      "teachers": [
+        "Parpiyeva S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Inoyatova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "5D",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6A",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "6B",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7A",
+      "subject": "Nem. t",
+      "teachers": [
+        "O`rmanova D",
+        "Obidova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7B",
+      "subject": "Geome",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 9,
+      "start": "14:45",
+      "end": "15:25",
+      "class": "7D",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5A",
+      "subject": "Tab. f",
+      "teachers": [
+        "Umrzaqova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5B",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "5D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Qosimova N",
+        "Orifxo`jayeva S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6A",
+      "subject": "Ona. t",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "6B",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ziyoviddinova M",
+        "G`oziboyev I"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7A",
+      "subject": "Geome",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7B",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 10,
+      "start": "15:30",
+      "end": "16:10",
+      "class": "7D",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5A",
+      "subject": "Matem",
+      "teachers": [
+        "Yuldashev B"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5B",
+      "subject": "Matem",
+      "teachers": [
+        "Sarimsoqova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "5D",
+      "subject": "Infor",
+      "teachers": [
+        "Abdumalikova Z",
+        "Abdurazzoqov R"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6A",
+      "subject": "Tarix",
+      "teachers": [
+        "Umarov G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "6B",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7A",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ziyoviddinova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7B",
+      "subject": "Ing. t",
+      "teachers": [
+        "Shamsiddinova L",
+        "Maxmudjanova S"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 11,
+      "start": "16:15",
+      "end": "16:55",
+      "class": "7D",
+      "subject": "Geome",
+      "teachers": [
+        "Turg`unova M"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7A",
+      "subject": "Algeb",
+      "teachers": [
+        "Otavaliyev O"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7B",
+      "subject": "Adabi",
+      "teachers": [
+        "Karimova G"
+      ]
+    },
+    {
+      "day": "Shanba",
+      "day_code": "Sh",
+      "period": 12,
+      "start": "17:00",
+      "end": "17:40",
+      "class": "7D",
+      "subject": "Rus. t",
+      "teachers": [
+        "Ummatov M",
+        "Ziyoviddinova M"
+      ]
+    }
+  ],
+  "teachers": [
+    "Abdullayeva M",
+    "Abdumalikova Z",
+    "Abdurasulov I",
+    "Abduraxmonov R",
+    "Abdurazzoqov R",
+    "Adashev J",
+    "Boymirzayeva D",
+    "Boymirzayeva F",
+    "G`aniyev B",
+    "G`oziboyev I",
+    "Ikramova O",
+    "Inoyatova S",
+    "Ismanova D",
+    "Jo`raboyev T",
+    "Juraboyeva F",
+    "Karimova G",
+    "Karimova M",
+    "Mamadjonova N",
+    "Maxmudjanova S",
+    "Mirzayeva D",
+    "Mo`minova M",
+    "Muradova M",
+    "Murodullayeva M",
+    "Nishanov S",
+    "Nosirova S",
+    "O`rmanova D",
+    "Obidova S",
+    "Olimjanova M",
+    "Orifxo`jayeva S",
+    "Otavaliyev O",
+    "Parpiyev M",
+    "Parpiyeva S",
+    "Qosimova N",
+    "Qozaqov M",
+    "Rasulov J",
+    "Raximov T",
+    "Rizzayeva A",
+    "Sarimsoqova S",
+    "Shamsiddinova L",
+    "Sultanova Z",
+    "To`ychiboyeva M",
+    "Tojiboyeva G",
+    "Tojiboyeva I",
+    "Tojiboyeva M",
+    "Turg`unova M",
+    "Umarov G",
+    "Ummatov M",
+    "Umrzaqova M",
+    "Valiyeva D",
+    "Xasanova N",
+    "Xodjiyeva M",
+    "Yuldashev B",
+    "Yusupov O",
+    "Yusupova N",
+    "Ziyoviddinova M"
+  ]
+}
